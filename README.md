@@ -1,18 +1,21 @@
 
 # cami_infinit
 
+just having free time, and using some for that project
+made by deadcore (vlogix or deadIV)
+
 **Cami Infinit** is a symbolic math expression engine using a custom notation `}-\-{` invented by **Mark R.**  
 It allows evaluation of infinite series, products, derivatives, integrals, plotting, and symbolic expressions easily.
 
 ---
 
-## 🔥 Custom Symbol: `}-\-{`
+## Custom Symbol: `}-\-{`
 
 Any expression wrapped in `}-\-{[ ... ]}` is evaluated by the library.
 
 ---
 
-## ✅ Supported Features
+## Supported Features
 
 | Feature         | Example                                                              |
 |----------------|----------------------------------------------------------------------|
@@ -30,7 +33,7 @@ Any expression wrapped in `}-\-{[ ... ]}` is evaluated by the library.
 
 ---
 
-## 🔧 Installation
+## Installation
 
 ```bash
 pip install cami_infinit
